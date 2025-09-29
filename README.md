@@ -66,5 +66,5 @@ To deploy MedEasy, follow these steps:
 
 ## Contact
 
-For more information, please contact Jay Patel at jaypatel45677@gmail.com.
+For more information, please contact Jay Patel at devendrarami2002@gmail.com.
 
